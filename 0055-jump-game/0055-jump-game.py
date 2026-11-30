@@ -15,6 +15,6 @@ class Solution(object):
 
             max_reach = max(max_reach , i+ nums[i])
 
-
+ 
         return True    
 
