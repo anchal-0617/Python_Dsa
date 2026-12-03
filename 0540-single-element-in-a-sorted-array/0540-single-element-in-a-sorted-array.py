@@ -19,6 +19,9 @@ class Solution(object):
             return nums[0]
         if nums[0] < nums[1]:
             return nums[0]
+       
+
+            # handles the case where last element is the single element
         if nums[len(nums)-1] > nums[len(nums)-2]:
             return nums[len(nums)-1]       
                 
