@@ -32,3 +32,37 @@ class Solution(object):
         #         if nums[i] + nums[j] ==target:
 
         #             return (i,j)
+        # for i in range(len(nums)):
+
+        #     complement = target - nums[i]
+
+        #     if complement in nums and nums.index(complement)!= i:
+
+        #         return (i, nums.index(complement)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
